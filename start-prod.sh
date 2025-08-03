@@ -1,0 +1,1 @@
+pm2 start ./command-server-go --name command-server
