@@ -4,12 +4,12 @@
 set -e
 
 # Configuration
-SERVER_HOST="5.133.9.244"
+SERVER_HOST="abc"
 SERVER_USER="root"
 REMOTE_DIR="~/command-server"
 REMOTE_PATH="$REMOTE_DIR/command-server-go"
 PM2_NAME="command-server"
-PM2_PATH="/root/.nvm/versions/node/v18.20.2/bin/pm2"
+PM2_PATH="/root/.nvm/versions/node/v18.20.8/bin/pm2"
 
 echo "Building command-server-go for Ubuntu..."
 
